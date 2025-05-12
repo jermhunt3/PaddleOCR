@@ -317,3 +317,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
       url={https://arxiv.org/abs/2510.14528},
 }
 ```
+
+- Fix the test that was flaky due to reliance on system time
