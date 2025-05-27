@@ -6,3 +6,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Remove the temporary debug endpoint before the release
+
+# Improve the default config so it works out of the box for dev

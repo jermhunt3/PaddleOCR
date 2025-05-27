@@ -3,3 +3,6 @@
 
 ## 2025-05-21
 - Correct the default value for the feature flag in production
+
+## 2025-05-27
+- Clean up the formatting and run the linter on the changed files
