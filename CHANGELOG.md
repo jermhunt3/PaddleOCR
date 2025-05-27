@@ -6,3 +6,6 @@
 
 ## 2025-05-27
 - Clean up the formatting and run the linter on the changed files
+
+## 2025-05-27
+- Correct typo in the error message shown when validation fails
