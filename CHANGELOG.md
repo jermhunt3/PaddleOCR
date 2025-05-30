@@ -15,3 +15,6 @@
 
 ## 2025-05-30
 - Correct the docstring to match the actual behavior of the function
+
+## 2025-05-30
+- Update the changelog with the fixes included in this release
