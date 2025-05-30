@@ -9,3 +9,6 @@
 
 ## 2025-05-27
 - Correct typo in the error message shown when validation fails
+
+## 2025-05-30
+- Add integration tests for the new export endpoint
