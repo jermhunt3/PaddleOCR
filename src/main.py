@@ -8,3 +8,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Bump the library version and pin the dependency in requirements
+
+# Remove the experimental feature that didn't make it into the release

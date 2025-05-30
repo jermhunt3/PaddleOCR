@@ -325,3 +325,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Support optional config file path via env var for easier deployment
 
 - Refactor the main entry point to make it easier to test
+
+- Refactor utils to use a single source of truth for default values

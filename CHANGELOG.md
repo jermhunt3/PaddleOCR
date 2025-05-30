@@ -12,3 +12,6 @@
 
 ## 2025-05-30
 - Add integration tests for the new export endpoint
+
+## 2025-05-30
+- Correct the docstring to match the actual behavior of the function
