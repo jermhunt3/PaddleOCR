@@ -6,3 +6,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Correct the default path used when no config file is specified
+
+# Remove the temporary debug endpoint before the release

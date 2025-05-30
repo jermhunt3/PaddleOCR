@@ -323,3 +323,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Improve the startup time by lazy-loading the heavy modules
 
 - Support optional config file path via env var for easier deployment
+
+- Refactor the main entry point to make it easier to test
