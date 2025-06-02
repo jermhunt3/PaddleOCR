@@ -329,3 +329,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Refactor utils to use a single source of truth for default values
 
 - Remove redundant check that was already covered by the validator
+
+- Implement request ID propagation for better tracing across services
