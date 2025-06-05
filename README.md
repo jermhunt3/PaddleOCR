@@ -331,3 +331,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Remove redundant check that was already covered by the validator
 
 - Implement request ID propagation for better tracing across services
+
+- Correct the default path used when no config file is specified
