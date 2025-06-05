@@ -21,3 +21,6 @@
 
 ## 2025-06-05
 - Refactor config loading into a separate module for better testability
+
+## 2025-06-05
+- Update README with installation steps and environment variable documentation
