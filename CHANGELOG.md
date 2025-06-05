@@ -18,3 +18,6 @@
 
 ## 2025-05-30
 - Update the changelog with the fixes included in this release
+
+## 2025-06-05
+- Refactor config loading into a separate module for better testability

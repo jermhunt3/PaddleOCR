@@ -8,3 +8,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Clean up debug print statements before the release
+
+# Support custom headers in the client for API key or auth tokens
