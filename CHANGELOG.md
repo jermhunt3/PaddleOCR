@@ -24,3 +24,6 @@
 
 ## 2025-06-05
 - Update README with installation steps and environment variable documentation
+
+## 2025-06-11
+- Implement request ID propagation for better tracing across services
