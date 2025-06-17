@@ -27,3 +27,6 @@
 
 ## 2025-06-11
 - Implement request ID propagation for better tracing across services
+
+## 2025-06-17
+- Add proper error handling for invalid config so the app doesn't crash on startup
