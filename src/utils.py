@@ -10,3 +10,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Fix the encoding issue when reading config files with non-ASCII
