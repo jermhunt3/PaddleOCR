@@ -30,3 +30,6 @@
 
 ## 2025-06-17
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2025-06-20
+- Handle missing optional field in the response without raising
