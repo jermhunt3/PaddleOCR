@@ -335,3 +335,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Correct the default path used when no config file is specified
 
 - Improve test coverage for the helpers module to above 90%
+
+- Update the license file and add the new third-party notices
