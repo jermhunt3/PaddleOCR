@@ -12,3 +12,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Add integration tests for the new export endpoint

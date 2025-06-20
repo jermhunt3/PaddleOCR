@@ -6,3 +6,5 @@
 # Handle the case when the external service returns an empty list
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Adjust the pool size to match the actual concurrency we need
