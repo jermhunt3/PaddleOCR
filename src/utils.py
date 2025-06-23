@@ -14,3 +14,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Add integration tests for the new export endpoint
+
+# Add a note in the README about the breaking change in 2.0

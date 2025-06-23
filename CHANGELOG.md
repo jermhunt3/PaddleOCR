@@ -33,3 +33,6 @@
 
 ## 2025-06-20
 - Handle missing optional field in the response without raising
+
+## 2025-06-23
+- Implement fallback to default value when config key is missing
