@@ -18,3 +18,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Correct the comparison that was using the wrong operator

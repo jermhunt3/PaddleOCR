@@ -12,3 +12,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Update dependencies and resolve compatibility warning from pytest
