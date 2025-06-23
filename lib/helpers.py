@@ -8,3 +8,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Adjust timeout and retry settings based on production observations
