@@ -337,3 +337,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Improve test coverage for the helpers module to above 90%
 
 - Update the license file and add the new third-party notices
+
+- Add integration test that covers the full flow from request to response
