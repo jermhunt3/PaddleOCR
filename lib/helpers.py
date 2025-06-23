@@ -10,3 +10,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Adjust timeout and retry settings based on production observations
+
+# Add a smoke test that runs in CI to catch obvious regressions
