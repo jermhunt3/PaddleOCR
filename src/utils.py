@@ -18,3 +18,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Bump the tool version and update the pre-commit hook config
