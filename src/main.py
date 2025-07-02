@@ -20,3 +20,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Correct the comparison that was using the wrong operator
+
+# Fix issue where empty input was not validated before passing to the parser
