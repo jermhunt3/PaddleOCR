@@ -39,3 +39,6 @@
 
 ## 2025-06-23
 - Handle missing optional field in the response without raising
+
+## 2025-07-02
+- Simplify the CLI by merging the two similar subcommands into one
