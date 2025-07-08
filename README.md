@@ -339,3 +339,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Update the license file and add the new third-party notices
 
 - Add integration test that covers the full flow from request to response
+
+- Refactor error handling to use a custom exception hierarchy
