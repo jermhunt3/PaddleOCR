@@ -24,3 +24,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Adjust buffer size for the stream reader to reduce memory usage
