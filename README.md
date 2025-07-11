@@ -341,3 +341,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Add integration test that covers the full flow from request to response
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Clean up the deprecated alias and point callers to the new name

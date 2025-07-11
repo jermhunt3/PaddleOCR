@@ -22,3 +22,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Adjust the queue size to prevent drops under burst traffic
