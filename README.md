@@ -343,3 +343,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Refactor error handling to use a custom exception hierarchy
 
 - Clean up the deprecated alias and point callers to the new name
+
+- Bump the version and tag the release in the repo

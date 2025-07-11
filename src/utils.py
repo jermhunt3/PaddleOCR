@@ -28,3 +28,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Fix race condition in the cache that could return stale data under load
+
+# Implement a simple metrics endpoint for Prometheus scraping
