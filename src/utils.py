@@ -26,3 +26,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Fix race condition in the cache that could return stale data under load

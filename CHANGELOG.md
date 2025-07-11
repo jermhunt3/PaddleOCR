@@ -42,3 +42,6 @@
 
 ## 2025-07-02
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2025-07-11
+- Support both YAML and JSON config formats for flexibility
