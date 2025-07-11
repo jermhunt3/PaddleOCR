@@ -14,3 +14,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Bump the version and tag the release in the repo

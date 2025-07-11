@@ -45,3 +45,6 @@
 
 ## 2025-07-11
 - Support both YAML and JSON config formats for flexibility
+
+## 2025-07-11
+- Simplify the build script by using the same steps for dev and prod
