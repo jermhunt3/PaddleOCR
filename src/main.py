@@ -24,3 +24,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Handle the case when the external service returns an empty list
+
+# Clean up the formatting and run the linter on the changed files

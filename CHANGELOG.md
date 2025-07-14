@@ -48,3 +48,6 @@
 
 ## 2025-07-11
 - Simplify the build script by using the same steps for dev and prod
+
+## 2025-07-14
+- Remove the unused parameter that was left from an old refactor
