@@ -26,3 +26,5 @@
 # Handle the case when the external service returns an empty list
 
 # Clean up the formatting and run the linter on the changed files
+
+# Implement a small in-memory cache for the config to avoid re-reading
