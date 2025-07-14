@@ -16,3 +16,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Bump the version and tag the release in the repo
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

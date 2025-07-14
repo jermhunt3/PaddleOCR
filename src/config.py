@@ -22,3 +22,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Implement a simple health check endpoint for the load balancer
+
+# Improve the error recovery when the database connection is lost

@@ -30,3 +30,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Bump version to 1.2.0 and add changelog entry for the new features
