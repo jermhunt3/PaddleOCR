@@ -345,3 +345,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Clean up the deprecated alias and point callers to the new name
 
 - Bump the version and tag the release in the repo
+
+- Remove obsolete workaround now that the upstream bug is fixed
