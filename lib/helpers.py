@@ -20,3 +20,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Remove the experimental feature that didn't make it into the release
