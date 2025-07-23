@@ -34,3 +34,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Bump the Docker base image to get the latest security patches
