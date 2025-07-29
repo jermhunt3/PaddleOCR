@@ -36,3 +36,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Bump the Docker base image to get the latest security patches
+
+# Remove the deprecated wrapper and use the library API directly
