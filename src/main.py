@@ -28,3 +28,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Clean up the formatting and run the linter on the changed files
