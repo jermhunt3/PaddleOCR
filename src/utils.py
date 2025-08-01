@@ -38,3 +38,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Simplify error messages so they are actionable for the end user
