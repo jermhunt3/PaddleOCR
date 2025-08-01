@@ -24,3 +24,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Add a unit test for the edge case when the list is empty
