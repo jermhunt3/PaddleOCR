@@ -26,3 +26,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Add a unit test for the edge case when the list is empty

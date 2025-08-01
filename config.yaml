@@ -28,3 +28,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Simplify the auth flow by using a single token source
+
+# Refactor the helper to accept an optional callback for progress
