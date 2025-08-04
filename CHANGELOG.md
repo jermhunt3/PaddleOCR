@@ -54,3 +54,6 @@
 
 ## 2025-08-04
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2025-08-04
+- Update the API docs with the new query parameters and examples
