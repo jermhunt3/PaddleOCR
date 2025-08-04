@@ -349,3 +349,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Remove obsolete workaround now that the upstream bug is fixed
