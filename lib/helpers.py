@@ -30,3 +30,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Bump the tool version and update the pre-commit hook config

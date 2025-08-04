@@ -40,3 +40,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Simplify error messages so they are actionable for the end user
+
+# Support passing secrets via a separate file for security
