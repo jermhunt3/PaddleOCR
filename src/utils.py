@@ -42,3 +42,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Support passing secrets via a separate file for security
+
+# Clean up the test fixtures and move shared data to a single file
