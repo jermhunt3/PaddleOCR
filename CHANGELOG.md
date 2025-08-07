@@ -63,3 +63,6 @@
 
 ## 2025-08-07
 - Remove the deprecated wrapper and use the library API directly
+
+## 2025-08-07
+- Remove obsolete workaround now that the upstream bug is fixed

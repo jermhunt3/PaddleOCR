@@ -355,3 +355,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Remove deprecated CLI flag and update docs to use the new option
+
+- Improve the startup time by lazy-loading the heavy modules
