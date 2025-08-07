@@ -60,3 +60,6 @@
 
 ## 2025-08-07
 - Correct the formula used for calculating the backoff delay
+
+## 2025-08-07
+- Remove the deprecated wrapper and use the library API directly
