@@ -34,3 +34,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust timeout and retry settings based on production observations
+
+# Improve the CLI help text so it's clear how to use each option

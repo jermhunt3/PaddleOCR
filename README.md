@@ -351,3 +351,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Fix the ordering of middleware so auth runs before the handler
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Adjust buffer size for the stream reader to reduce memory usage

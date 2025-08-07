@@ -57,3 +57,6 @@
 
 ## 2025-08-04
 - Update the API docs with the new query parameters and examples
+
+## 2025-08-07
+- Correct the formula used for calculating the backoff delay
