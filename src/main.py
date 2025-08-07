@@ -36,3 +36,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Handle timeout gracefully and return a clear error to the caller

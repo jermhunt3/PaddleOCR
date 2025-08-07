@@ -357,3 +357,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Remove deprecated CLI flag and update docs to use the new option
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Correct typo in the error message shown when validation fails
