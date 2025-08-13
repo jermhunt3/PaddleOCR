@@ -34,3 +34,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Support config reload without restart via SIGHUP or file watch

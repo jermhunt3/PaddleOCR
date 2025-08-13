@@ -32,3 +32,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Bump the tool version and update the pre-commit hook config
+
+# Remove obsolete workaround now that the upstream bug is fixed
