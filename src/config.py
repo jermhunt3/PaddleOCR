@@ -32,3 +32,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Fix the ordering of middleware so auth runs before the handler
