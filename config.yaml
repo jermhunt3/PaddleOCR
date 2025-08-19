@@ -34,3 +34,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Update the changelog with the fixes included in this release
+
+# Add integration test that covers the full flow from request to response

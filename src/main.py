@@ -42,3 +42,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Improve the default config so it works out of the box for dev
+
+# Bump version to 1.2.0 and add changelog entry for the new features
