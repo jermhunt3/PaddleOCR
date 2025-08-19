@@ -40,3 +40,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Simplify the config validation by using a declarative schema
+
+# Improve the default config so it works out of the box for dev

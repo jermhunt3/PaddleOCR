@@ -361,3 +361,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Correct typo in the error message shown when validation fails
 
 - Correct the formula used for calculating the backoff delay
+
+- Handle the case when the config file exists but is not readable
