@@ -72,3 +72,6 @@
 
 ## 2025-08-19
 - Clean up the test fixtures and move shared data to a single file
+
+## 2025-08-19
+- Update documentation to reflect the new API and usage examples

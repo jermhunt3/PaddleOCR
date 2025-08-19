@@ -363,3 +363,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Correct the formula used for calculating the backoff delay
 
 - Handle the case when the config file exists but is not readable
+
+- Adjust the pool size to match the actual concurrency we need
