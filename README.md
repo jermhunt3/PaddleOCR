@@ -359,3 +359,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Improve the startup time by lazy-loading the heavy modules
 
 - Correct typo in the error message shown when validation fails
+
+- Correct the formula used for calculating the backoff delay

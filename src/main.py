@@ -38,3 +38,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Simplify the config validation by using a declarative schema

@@ -36,3 +36,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Correct the default path used when no config file is specified
