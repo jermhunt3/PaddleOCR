@@ -66,3 +66,6 @@
 
 ## 2025-08-07
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2025-08-19
+- Fix the ordering of middleware so auth runs before the handler
