@@ -32,3 +32,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Update the changelog with the fixes included in this release

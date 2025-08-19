@@ -69,3 +69,6 @@
 
 ## 2025-08-19
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2025-08-19
+- Clean up the test fixtures and move shared data to a single file

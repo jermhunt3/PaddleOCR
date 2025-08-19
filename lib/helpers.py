@@ -34,3 +34,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Add integration tests for the new export endpoint
