@@ -36,3 +36,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Add integration tests for the new export endpoint
+
+# Handle timeout gracefully and return a clear error to the caller
