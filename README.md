@@ -367,3 +367,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Adjust the pool size to match the actual concurrency we need
 
 - Add a unit test for the edge case when the list is empty
+
+- Add integration test that covers the full flow from request to response
