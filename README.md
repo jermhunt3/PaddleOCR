@@ -365,3 +365,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Handle the case when the config file exists but is not readable
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Add a unit test for the edge case when the list is empty

@@ -40,3 +40,5 @@
 # Correct the default path used when no config file is specified
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Update the API docs with the new query parameters and examples
