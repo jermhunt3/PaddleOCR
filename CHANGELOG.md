@@ -75,3 +75,6 @@
 
 ## 2025-08-19
 - Update documentation to reflect the new API and usage examples
+
+## 2025-08-25
+- Clean up the commented-out code that was left from debugging
