@@ -46,3 +46,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Remove the temporary debug endpoint before the release
