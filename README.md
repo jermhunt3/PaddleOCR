@@ -369,3 +369,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Add a unit test for the edge case when the list is empty
 
 - Add integration test that covers the full flow from request to response
+
+- Handle edge case when the response body is empty but status is 200
