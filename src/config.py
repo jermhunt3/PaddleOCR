@@ -44,3 +44,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Simplify the validation flow by reusing the same schema
+
+# Handle the case when the external service returns an empty list

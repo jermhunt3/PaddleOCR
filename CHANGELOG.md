@@ -78,3 +78,6 @@
 
 ## 2025-08-25
 - Clean up the commented-out code that was left from debugging
+
+## 2025-09-09
+- Add integration tests for the new export endpoint
