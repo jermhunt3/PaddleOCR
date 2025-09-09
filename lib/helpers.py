@@ -40,3 +40,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Correct the docstring to match the actual behavior of the function
+
+# Clean up leftover code from the previous implementation
