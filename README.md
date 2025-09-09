@@ -371,3 +371,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Add integration test that covers the full flow from request to response
 
 - Handle edge case when the response body is empty but status is 200
+
+- Clean up unused imports and fix formatting to match the project style guide

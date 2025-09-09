@@ -81,3 +81,6 @@
 
 ## 2025-09-09
 - Add integration tests for the new export endpoint
+
+## 2025-09-09
+- Clean up the TODO comments that were already addressed

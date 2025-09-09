@@ -46,3 +46,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Handle the case when the external service returns an empty list
+
+# Add a smoke test that runs in CI to catch obvious regressions
