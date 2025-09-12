@@ -373,3 +373,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Handle edge case when the response body is empty but status is 200
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Improve the startup time by lazy-loading the heavy modules
