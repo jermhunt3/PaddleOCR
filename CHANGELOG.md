@@ -87,3 +87,6 @@
 
 ## 2025-09-12
 - Clean up leftover code from the previous implementation
+
+## 2025-09-12
+- Support custom headers in the client for API key or auth tokens
