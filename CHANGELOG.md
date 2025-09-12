@@ -84,3 +84,6 @@
 
 ## 2025-09-09
 - Clean up the TODO comments that were already addressed
+
+## 2025-09-12
+- Clean up leftover code from the previous implementation

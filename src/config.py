@@ -48,3 +48,5 @@
 # Handle the case when the external service returns an empty list
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Implement a simple health check endpoint for the load balancer
