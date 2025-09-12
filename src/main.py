@@ -48,3 +48,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Remove the temporary debug endpoint before the release
+
+# Add a note in the README about the breaking change in 2.0
