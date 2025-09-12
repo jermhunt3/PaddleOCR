@@ -90,3 +90,6 @@
 
 ## 2025-09-12
 - Support custom headers in the client for API key or auth tokens
+
+## 2025-09-12
+- Remove the unused parameter that was left from an old refactor
