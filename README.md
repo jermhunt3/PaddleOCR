@@ -377,3 +377,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Improve the startup time by lazy-loading the heavy modules
 
 - Add a unit test for the edge case when the list is empty
+
+- Correct the formula used for calculating the backoff delay
