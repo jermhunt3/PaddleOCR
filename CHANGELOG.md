@@ -93,3 +93,6 @@
 
 ## 2025-09-12
 - Remove the unused parameter that was left from an old refactor
+
+## 2025-09-15
+- Improve test coverage for the helpers module to above 90%
