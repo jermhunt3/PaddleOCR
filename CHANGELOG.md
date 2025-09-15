@@ -96,3 +96,6 @@
 
 ## 2025-09-15
 - Improve test coverage for the helpers module to above 90%
+
+## 2025-09-15
+- Add a comment explaining why we disable the linter on this line

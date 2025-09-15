@@ -44,3 +44,5 @@
 # Clean up leftover code from the previous implementation
 
 # Remove the unused parameter that was left from an old refactor
+
+# Remove the deprecated wrapper and use the library API directly
