@@ -56,3 +56,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Fix the test that was flaky due to reliance on system time
+
+# Fix the ordering of middleware so auth runs before the handler

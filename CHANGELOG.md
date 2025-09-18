@@ -99,3 +99,6 @@
 
 ## 2025-09-15
 - Add a comment explaining why we disable the linter on this line
+
+## 2025-09-18
+- Remove the feature flag now that the feature is fully rolled out
