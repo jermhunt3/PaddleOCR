@@ -54,3 +54,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Bump the CI image to use the latest stable runner version
+
+# Fix the test that was flaky due to reliance on system time

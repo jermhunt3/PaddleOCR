@@ -383,3 +383,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Fix the ordering of middleware so auth runs before the handler
 
 - Improve test coverage for the helpers module to above 90%
+
+- Adjust timeout and retry settings based on production observations
