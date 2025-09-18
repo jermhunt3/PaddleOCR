@@ -58,3 +58,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Update the API docs with the new query parameters and examples

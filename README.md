@@ -385,3 +385,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Improve test coverage for the helpers module to above 90%
 
 - Adjust timeout and retry settings based on production observations
+
+- Adjust default timeout value to prevent premature connection drops
