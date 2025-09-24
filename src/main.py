@@ -64,3 +64,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Handle connection reset by the peer without crashing the worker

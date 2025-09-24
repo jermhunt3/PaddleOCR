@@ -387,3 +387,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Adjust timeout and retry settings based on production observations
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Refactor the data layer to separate read and write paths
