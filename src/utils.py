@@ -50,3 +50,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Clean up the deprecated alias and point callers to the new name
