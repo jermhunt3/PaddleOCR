@@ -52,3 +52,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Handle the case when the external service returns an empty list
+
+# Adjust the queue size to prevent drops under burst traffic
