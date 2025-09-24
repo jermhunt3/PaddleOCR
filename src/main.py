@@ -62,3 +62,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Simplify the build script by using the same steps for dev and prod

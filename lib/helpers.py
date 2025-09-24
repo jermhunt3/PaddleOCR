@@ -48,3 +48,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Update README with installation steps and environment variable documentation
+
+# Implement proper cleanup of resources when the process receives SIGTERM
