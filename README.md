@@ -391,3 +391,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Refactor the data layer to separate read and write paths
 
 - Implement a simple health check endpoint for the load balancer
+
+- Support both relative and absolute paths for the config file
