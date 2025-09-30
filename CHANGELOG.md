@@ -105,3 +105,6 @@
 
 ## 2025-09-30
 - Refactor the client to use async context manager for the session
+
+## 2025-09-30
+- Bump minimum Python version to 3.10 and update type hints accordingly
