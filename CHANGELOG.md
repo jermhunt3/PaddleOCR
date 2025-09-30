@@ -102,3 +102,6 @@
 
 ## 2025-09-18
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2025-09-30
+- Refactor the client to use async context manager for the session
