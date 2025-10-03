@@ -56,3 +56,5 @@
 # Improve the setup script to check for required tools before running
 
 # Clean up the TODO comments that were already addressed
+
+# Clean up the test fixtures and move shared data to a single file

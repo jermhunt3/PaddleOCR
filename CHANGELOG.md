@@ -108,3 +108,6 @@
 
 ## 2025-09-30
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2025-10-03
+- Remove the deprecated wrapper and use the library API directly

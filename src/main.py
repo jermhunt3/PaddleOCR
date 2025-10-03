@@ -66,3 +66,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Handle connection reset by the peer without crashing the worker
+
+# Improve the CLI help text so it's clear how to use each option
