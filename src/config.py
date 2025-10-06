@@ -54,3 +54,5 @@
 # Handle the case when the external service returns an empty list
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Adjust timeout and retry settings based on production observations
