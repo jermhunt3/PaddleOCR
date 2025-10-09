@@ -54,3 +54,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Simplify the config merge logic so overrides are predictable
+
+# Implement a small in-memory cache for the config to avoid re-reading

@@ -68,3 +68,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Implement retry logic for the API client when the remote returns 5xx
