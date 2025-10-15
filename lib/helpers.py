@@ -56,3 +56,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Fix the off-by-one error in the date range iterator
