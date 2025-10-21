@@ -52,3 +52,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Support both relative and absolute paths for the config file
