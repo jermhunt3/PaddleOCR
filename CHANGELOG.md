@@ -114,3 +114,6 @@
 
 ## 2025-10-21
 - Fix the memory leak in the long-running worker process
+
+## 2025-10-21
+- Support both relative and absolute paths for the config file
