@@ -393,3 +393,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Implement a simple health check endpoint for the load balancer
 
 - Support both relative and absolute paths for the config file
+
+- Update the contributing guide with the new review process
