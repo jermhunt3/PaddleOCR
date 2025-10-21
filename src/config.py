@@ -56,3 +56,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust timeout and retry settings based on production observations
+
+# Add a note in the README about the breaking change in 2.0

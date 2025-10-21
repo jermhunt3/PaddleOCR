@@ -111,3 +111,6 @@
 
 ## 2025-10-03
 - Remove the deprecated wrapper and use the library API directly
+
+## 2025-10-21
+- Fix the memory leak in the long-running worker process
