@@ -117,3 +117,6 @@
 
 ## 2025-10-21
 - Support both relative and absolute paths for the config file
+
+## 2025-10-24
+- Bump dependency to get the security fix for the reported CVE
