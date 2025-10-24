@@ -395,3 +395,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Support both relative and absolute paths for the config file
 
 - Update the contributing guide with the new review process
+
+- Implement fallback to default value when config key is missing

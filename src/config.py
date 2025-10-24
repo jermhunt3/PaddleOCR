@@ -60,3 +60,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Handle the redirect response and follow it to get the final resource
+
+# Add integration test that covers the full flow from request to response
