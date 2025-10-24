@@ -120,3 +120,6 @@
 
 ## 2025-10-24
 - Bump dependency to get the security fix for the reported CVE
+
+## 2025-10-24
+- Improve test coverage for the helpers module to above 90%
