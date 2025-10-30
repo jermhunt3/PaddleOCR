@@ -397,3 +397,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Update the contributing guide with the new review process
 
 - Implement fallback to default value when config key is missing
+
+- Update the contributing guide with the new review process
