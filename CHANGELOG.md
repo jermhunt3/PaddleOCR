@@ -123,3 +123,6 @@
 
 ## 2025-10-24
 - Improve test coverage for the helpers module to above 90%
+
+## 2025-10-30
+- Implement a simple health check endpoint for the load balancer
