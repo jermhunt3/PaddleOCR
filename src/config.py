@@ -62,3 +62,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Add integration test that covers the full flow from request to response
+
+# Bump dependency to get the security fix for the reported CVE

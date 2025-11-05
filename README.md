@@ -399,3 +399,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Implement fallback to default value when config key is missing
 
 - Update the contributing guide with the new review process
+
+- Remove the unused parameter that was left from an old refactor
