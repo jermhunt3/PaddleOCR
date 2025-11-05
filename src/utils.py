@@ -54,3 +54,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Support both relative and absolute paths for the config file
+
+# Implement proper cleanup of resources when the process receives SIGTERM
