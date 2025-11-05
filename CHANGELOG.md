@@ -129,3 +129,6 @@
 
 ## 2025-11-05
 - Support both relative and absolute paths for the config file
+
+## 2025-11-05
+- Update the deployment docs with the new environment variables
