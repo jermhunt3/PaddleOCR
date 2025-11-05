@@ -126,3 +126,6 @@
 
 ## 2025-10-30
 - Implement a simple health check endpoint for the load balancer
+
+## 2025-11-05
+- Support both relative and absolute paths for the config file

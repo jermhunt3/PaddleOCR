@@ -64,3 +64,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Support passing options through the config file as well as CLI
