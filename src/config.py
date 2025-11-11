@@ -66,3 +66,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Support passing options through the config file as well as CLI
+
+# Correct the timestamp format to use ISO 8601 for consistency
