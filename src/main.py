@@ -74,3 +74,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Remove the temporary debug endpoint before the release

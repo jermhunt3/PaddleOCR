@@ -401,3 +401,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Update the contributing guide with the new review process
 
 - Remove the unused parameter that was left from an old refactor
+
+- Add integration tests for the new export endpoint
