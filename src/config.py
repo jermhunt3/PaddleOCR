@@ -68,3 +68,5 @@
 # Support passing options through the config file as well as CLI
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Implement a small in-memory cache for the config to avoid re-reading
