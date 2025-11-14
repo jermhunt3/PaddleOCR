@@ -68,3 +68,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Simplify the config validation by using a declarative schema
