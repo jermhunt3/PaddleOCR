@@ -66,3 +66,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Adjust log level for noisy messages that were filling the logs

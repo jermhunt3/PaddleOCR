@@ -76,3 +76,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Remove the temporary debug endpoint before the release
+
+# Bump version to 1.2.0 and add changelog entry for the new features
