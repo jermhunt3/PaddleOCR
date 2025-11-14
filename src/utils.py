@@ -58,3 +58,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Correct the formula used for calculating the backoff delay
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

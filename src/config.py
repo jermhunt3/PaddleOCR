@@ -70,3 +70,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Implement retry logic for the API client when the remote returns 5xx

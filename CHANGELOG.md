@@ -132,3 +132,6 @@
 
 ## 2025-11-05
 - Update the deployment docs with the new environment variables
+
+## 2025-11-14
+- Simplify the validation flow by reusing the same schema
