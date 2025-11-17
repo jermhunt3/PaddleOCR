@@ -66,3 +66,5 @@
 # Handle the case when the external service returns an empty list
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Add a unit test for the edge case when the list is empty

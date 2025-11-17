@@ -68,3 +68,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Clean up the TODO comments that were already addressed
+
+# Support both relative and absolute paths for the config file
