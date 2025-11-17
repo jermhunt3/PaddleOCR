@@ -72,3 +72,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
