@@ -405,3 +405,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Add integration tests for the new export endpoint
 
 - Add a unit test for the edge case when the list is empty
+
+- Correct the comparison that was using the wrong operator

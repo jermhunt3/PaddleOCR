@@ -135,3 +135,6 @@
 
 ## 2025-11-14
 - Simplify the validation flow by reusing the same schema
+
+## 2025-11-17
+- Correct the default value for the feature flag in production
