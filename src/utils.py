@@ -64,3 +64,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Handle the case when the external service returns an empty list
+
+# Implement a simple metrics endpoint for Prometheus scraping
