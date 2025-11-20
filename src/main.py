@@ -82,3 +82,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Correct the default value for the feature flag in production
+
+# Adjust the queue size to prevent drops under burst traffic
