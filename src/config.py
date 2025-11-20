@@ -76,3 +76,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Remove the unused parameter that was left from an old refactor
+
+# Fix bug where the parser would hang on malformed input

@@ -86,3 +86,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Implement proper backoff with jitter for the retry logic
+
+# Fix the off-by-one error in the date range iterator
