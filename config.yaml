@@ -70,3 +70,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Support both relative and absolute paths for the config file
+
+# Simplify the config merge logic so overrides are predictable
