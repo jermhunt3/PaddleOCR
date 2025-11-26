@@ -80,3 +80,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Fix issue where empty input was not validated before passing to the parser
