@@ -78,3 +78,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Fix bug where the parser would hang on malformed input
+
+# Improve logging so we can trace requests through the pipeline in production
