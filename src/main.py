@@ -88,3 +88,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Fix the off-by-one error in the date range iterator
+
+# Fix issue where empty input was not validated before passing to the parser

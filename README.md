@@ -409,3 +409,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Correct the comparison that was using the wrong operator
 
 - Refactor the data layer to separate read and write paths
+
+- Handle the duplicate key case by merging the values instead of failing

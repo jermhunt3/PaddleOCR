@@ -72,3 +72,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Support passing options through the config file as well as CLI
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
