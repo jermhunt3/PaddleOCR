@@ -74,3 +74,5 @@
 # Support passing options through the config file as well as CLI
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Handle connection reset by the peer without crashing the worker

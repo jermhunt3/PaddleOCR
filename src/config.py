@@ -84,3 +84,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Improve the default config so it works out of the box for dev
