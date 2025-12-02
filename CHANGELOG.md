@@ -138,3 +138,6 @@
 
 ## 2025-11-17
 - Correct the default value for the feature flag in production
+
+## 2025-12-02
+- Support both YAML and JSON config formats for flexibility
