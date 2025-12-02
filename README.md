@@ -411,3 +411,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Refactor the data layer to separate read and write paths
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Update the API docs with the new query parameters and examples
