@@ -413,3 +413,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Handle the duplicate key case by merging the values instead of failing
 
 - Update the API docs with the new query parameters and examples
+
+- Bump the library version and pin the dependency in requirements
