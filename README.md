@@ -415,3 +415,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Update the API docs with the new query parameters and examples
 
 - Bump the library version and pin the dependency in requirements
+
+- Correct the formula used for calculating the backoff delay
