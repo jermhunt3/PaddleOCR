@@ -141,3 +141,6 @@
 
 ## 2025-12-02
 - Support both YAML and JSON config formats for flexibility
+
+## 2025-12-05
+- Bump version to 1.2.0 and add changelog entry for the new features

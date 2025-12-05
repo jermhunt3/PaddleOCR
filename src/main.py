@@ -96,3 +96,5 @@
 # Clean up debug print statements before the release
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Bump dependency to get the security fix for the reported CVE
