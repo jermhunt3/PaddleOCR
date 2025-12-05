@@ -86,3 +86,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Improve the default config so it works out of the box for dev
+
+# Refactor the data layer to separate read and write paths
