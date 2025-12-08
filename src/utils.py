@@ -78,3 +78,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Implement request ID propagation for better tracing across services
