@@ -74,3 +74,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Bump the Docker base image to get the latest security patches
+
+# Improve performance by caching the result of the expensive lookup
