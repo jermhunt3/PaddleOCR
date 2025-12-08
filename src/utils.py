@@ -80,3 +80,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Implement request ID propagation for better tracing across services
+
+# Adjust log level for noisy messages that were filling the logs
