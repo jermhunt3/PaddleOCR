@@ -98,3 +98,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Remove the experimental feature that didn't make it into the release
