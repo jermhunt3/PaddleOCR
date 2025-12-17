@@ -100,3 +100,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Remove the experimental feature that didn't make it into the release
+
+# Add validation for the config schema before applying settings
