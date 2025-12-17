@@ -88,3 +88,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Refactor the data layer to separate read and write paths
+
+# Remove the temporary debug endpoint before the release
