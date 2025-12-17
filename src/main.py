@@ -102,3 +102,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Add validation for the config schema before applying settings
+
+# Update the changelog with the fixes included in this release

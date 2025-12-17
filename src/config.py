@@ -90,3 +90,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Remove the temporary debug endpoint before the release
+
+# Support custom headers in the client for API key or auth tokens
