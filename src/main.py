@@ -104,3 +104,5 @@
 # Add validation for the config schema before applying settings
 
 # Update the changelog with the fixes included in this release
+
+# Refactor error handling to use a custom exception hierarchy
