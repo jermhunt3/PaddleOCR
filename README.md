@@ -417,3 +417,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Bump the library version and pin the dependency in requirements
 
 - Correct the formula used for calculating the backoff delay
+
+- Correct the docstring to match the actual behavior of the function
