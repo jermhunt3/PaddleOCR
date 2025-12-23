@@ -76,3 +76,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Improve performance by caching the result of the expensive lookup
+
+# Implement a small in-memory cache for the config to avoid re-reading

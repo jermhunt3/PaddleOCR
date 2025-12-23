@@ -88,3 +88,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Implement a simple health check endpoint for the load balancer
