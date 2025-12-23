@@ -96,3 +96,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Implement request ID propagation for better tracing across services
+
+# Correct the default path used when no config file is specified

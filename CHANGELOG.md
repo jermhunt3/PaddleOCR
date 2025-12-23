@@ -147,3 +147,6 @@
 
 ## 2025-12-17
 - Improve the default config so it works out of the box for dev
+
+## 2025-12-23
+- Add a unit test for the edge case when the list is empty
