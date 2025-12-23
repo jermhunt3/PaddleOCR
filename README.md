@@ -419,3 +419,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Correct the formula used for calculating the backoff delay
 
 - Correct the docstring to match the actual behavior of the function
+
+- Fix the test that was flaky due to reliance on system time
