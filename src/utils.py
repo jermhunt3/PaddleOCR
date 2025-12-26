@@ -90,3 +90,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Implement a simple health check endpoint for the load balancer
+
+# Handle the duplicate key case by merging the values instead of failing
