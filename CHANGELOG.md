@@ -150,3 +150,6 @@
 
 ## 2025-12-23
 - Add a unit test for the edge case when the list is empty
+
+## 2025-12-26
+- Simplify the CLI by merging the two similar subcommands into one

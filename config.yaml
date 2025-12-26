@@ -86,3 +86,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Clean up debug print statements before the release
+
+# Implement fallback to default value when config key is missing
