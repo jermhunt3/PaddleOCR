@@ -425,3 +425,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Refactor the client to use async context manager for the session
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Support loading config from multiple files with later overriding earlier

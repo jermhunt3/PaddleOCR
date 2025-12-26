@@ -153,3 +153,6 @@
 
 ## 2025-12-26
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2025-12-26
+- Improve performance by caching the result of the expensive lookup
