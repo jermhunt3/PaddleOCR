@@ -110,3 +110,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Fix the test that was flaky due to reliance on system time
