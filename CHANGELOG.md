@@ -156,3 +156,6 @@
 
 ## 2025-12-26
 - Improve performance by caching the result of the expensive lookup
+
+## 2025-12-29
+- Simplify the main loop by extracting request handling into a dedicated function
