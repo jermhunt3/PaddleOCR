@@ -429,3 +429,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Support loading config from multiple files with later overriding earlier
 
 - Handle missing optional field in the response without raising
+
+- Update README with installation steps and environment variable documentation
