@@ -159,3 +159,6 @@
 
 ## 2025-12-29
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2025-12-29
+- Implement basic rate limiting to avoid overwhelming the downstream service
