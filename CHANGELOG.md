@@ -162,3 +162,6 @@
 
 ## 2025-12-29
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2026-01-01
+- Remove the deprecated wrapper and use the library API directly
