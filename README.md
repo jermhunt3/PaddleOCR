@@ -431,3 +431,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Handle missing optional field in the response without raising
 
 - Update README with installation steps and environment variable documentation
+
+- Improve performance by caching the result of the expensive lookup
