@@ -102,3 +102,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Handle the duplicate key case by merging the values instead of failing
