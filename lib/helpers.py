@@ -84,3 +84,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Improve test coverage for the helpers module to above 90%
+
+# Support custom headers in the client for API key or auth tokens
