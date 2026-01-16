@@ -118,3 +118,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Simplify the CLI by merging the two similar subcommands into one
