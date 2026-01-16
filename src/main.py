@@ -112,3 +112,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Fix the test that was flaky due to reliance on system time
+
+# Simplify the auth flow by using a single token source
