@@ -435,3 +435,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Improve performance by caching the result of the expensive lookup
 
 - Clean up the deprecated alias and point callers to the new name
+
+- Remove redundant check that was already covered by the validator
