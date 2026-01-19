@@ -122,3 +122,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Correct the default path used when no config file is specified
