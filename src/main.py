@@ -120,3 +120,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

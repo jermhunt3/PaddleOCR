@@ -165,3 +165,6 @@
 
 ## 2026-01-01
 - Remove the deprecated wrapper and use the library API directly
+
+## 2026-01-19
+- Simplify the validation flow by reusing the same schema
