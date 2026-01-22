@@ -104,3 +104,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Remove the temporary debug endpoint before the release
