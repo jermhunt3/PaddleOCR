@@ -94,3 +94,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Remove deprecated CLI flag and update docs to use the new option
