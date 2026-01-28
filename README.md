@@ -437,3 +437,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Clean up the deprecated alias and point callers to the new name
 
 - Remove redundant check that was already covered by the validator
+
+- Add a note in the README about the breaking change in 2.0
