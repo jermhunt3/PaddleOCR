@@ -106,3 +106,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Remove the temporary debug endpoint before the release
+
+# Update the contributing guide with the new review process
