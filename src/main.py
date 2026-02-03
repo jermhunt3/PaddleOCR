@@ -128,3 +128,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Refactor config loading into a separate module for better testability
