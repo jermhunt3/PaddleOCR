@@ -168,3 +168,6 @@
 
 ## 2026-01-19
 - Simplify the validation flow by reusing the same schema
+
+## 2026-02-03
+- Improve test coverage for the helpers module to above 90%
