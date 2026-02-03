@@ -126,3 +126,5 @@
 # Correct the default path used when no config file is specified
 
 # Remove the experimental feature that didn't make it into the release
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
