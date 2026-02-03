@@ -130,3 +130,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Refactor config loading into a separate module for better testability
+
+# Fix issue where empty input was not validated before passing to the parser
