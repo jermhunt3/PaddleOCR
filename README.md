@@ -439,3 +439,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Remove redundant check that was already covered by the validator
 
 - Add a note in the README about the breaking change in 2.0
+
+- Bump the Docker base image to get the latest security patches
