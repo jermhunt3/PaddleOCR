@@ -132,3 +132,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Update the changelog with the fixes included in this release
