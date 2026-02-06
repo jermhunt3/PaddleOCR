@@ -108,3 +108,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Update the contributing guide with the new review process
+
+# Adjust the queue size to prevent drops under burst traffic

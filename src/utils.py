@@ -96,3 +96,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Implement fallback to default value when config key is missing
