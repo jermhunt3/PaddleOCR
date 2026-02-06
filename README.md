@@ -441,3 +441,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Add a note in the README about the breaking change in 2.0
 
 - Bump the Docker base image to get the latest security patches
+
+- Implement retry logic for the API client when the remote returns 5xx
