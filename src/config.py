@@ -112,3 +112,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

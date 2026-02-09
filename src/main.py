@@ -134,3 +134,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Update the changelog with the fixes included in this release
+
+# Adjust buffer size for the stream reader to reduce memory usage
