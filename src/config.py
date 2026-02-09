@@ -114,3 +114,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Update the contributing guide with the new review process
