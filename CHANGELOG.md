@@ -171,3 +171,6 @@
 
 ## 2026-02-03
 - Improve test coverage for the helpers module to above 90%
+
+## 2026-02-09
+- Correct the docstring to match the actual behavior of the function
