@@ -136,3 +136,5 @@
 # Update the changelog with the fixes included in this release
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Support both relative and absolute paths for the config file
