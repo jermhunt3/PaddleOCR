@@ -449,3 +449,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Improve the setup script to check for required tools before running
 
 - Handle the partial write case and retry the remaining bytes
+
+- Remove the unused parameter that was left from an old refactor
