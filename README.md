@@ -447,3 +447,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Simplify the main loop by extracting request handling into a dedicated function
 
 - Improve the setup script to check for required tools before running
+
+- Handle the partial write case and retry the remaining bytes
