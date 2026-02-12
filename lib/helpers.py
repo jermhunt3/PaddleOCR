@@ -94,3 +94,5 @@
 # Update the license file and add the new third-party notices
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Refactor the data layer to separate read and write paths
