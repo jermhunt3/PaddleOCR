@@ -445,3 +445,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Simplify the main loop by extracting request handling into a dedicated function
+
+- Improve the setup script to check for required tools before running

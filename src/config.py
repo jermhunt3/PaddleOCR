@@ -116,3 +116,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Update the contributing guide with the new review process
+
+# Adjust the queue size to prevent drops under burst traffic
