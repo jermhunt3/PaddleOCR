@@ -174,3 +174,6 @@
 
 ## 2026-02-09
 - Correct the docstring to match the actual behavior of the function
+
+## 2026-02-12
+- Bump dependency to get the security fix for the reported CVE
