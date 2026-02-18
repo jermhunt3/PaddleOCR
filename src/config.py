@@ -122,3 +122,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Handle the case when the external service returns an empty list
