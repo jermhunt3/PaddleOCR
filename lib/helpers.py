@@ -96,3 +96,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Refactor the data layer to separate read and write paths
+
+# Implement proper backoff with jitter for the retry logic
