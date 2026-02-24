@@ -98,3 +98,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Implement fallback to default value when config key is missing
+
+# Correct the docstring to match the actual behavior of the function

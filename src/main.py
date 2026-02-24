@@ -140,3 +140,5 @@
 # Support both relative and absolute paths for the config file
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Clean up debug print statements before the release
