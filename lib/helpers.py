@@ -98,3 +98,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Implement proper backoff with jitter for the retry logic
+
+# Improve error message when the required env var is not set
