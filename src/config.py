@@ -124,3 +124,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Handle the case when the external service returns an empty list
+
+# Support passing options through the config file as well as CLI
