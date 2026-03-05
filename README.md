@@ -451,3 +451,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Handle the partial write case and retry the remaining bytes
 
 - Remove the unused parameter that was left from an old refactor
+
+- Fix incorrect type hint that was causing mypy to fail in CI

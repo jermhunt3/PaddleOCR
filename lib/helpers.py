@@ -100,3 +100,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Improve error message when the required env var is not set
+
+# Correct the docstring to match the actual behavior of the function
