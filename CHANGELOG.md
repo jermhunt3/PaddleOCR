@@ -177,3 +177,6 @@
 
 ## 2026-02-12
 - Bump dependency to get the security fix for the reported CVE
+
+## 2026-03-11
+- Implement a simple metrics endpoint for Prometheus scraping
