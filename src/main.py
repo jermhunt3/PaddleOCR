@@ -142,3 +142,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Clean up debug print statements before the release
+
+# Implement proper backoff with jitter for the retry logic
