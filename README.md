@@ -457,3 +457,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Refactor error handling to use a custom exception hierarchy
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Bump minimum Python version to 3.10 and update type hints accordingly

@@ -104,3 +104,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Remove the experimental feature that didn't make it into the release
+
+# Add a smoke test that runs in CI to catch obvious regressions
