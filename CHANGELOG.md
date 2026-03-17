@@ -180,3 +180,6 @@
 
 ## 2026-03-11
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2026-03-17
+- Improve the error recovery when the database connection is lost
