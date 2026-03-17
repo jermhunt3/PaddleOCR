@@ -459,3 +459,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Handle timeout gracefully and return a clear error to the caller
 
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+- Correct the timestamp format to use ISO 8601 for consistency
