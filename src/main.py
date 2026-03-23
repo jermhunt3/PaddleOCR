@@ -144,3 +144,5 @@
 # Clean up debug print statements before the release
 
 # Implement proper backoff with jitter for the retry logic
+
+# Handle the partial write case and retry the remaining bytes
