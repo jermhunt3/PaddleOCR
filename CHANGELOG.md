@@ -183,3 +183,6 @@
 
 ## 2026-03-17
 - Improve the error recovery when the database connection is lost
+
+## 2026-03-23
+- Update the API docs with the new query parameters and examples

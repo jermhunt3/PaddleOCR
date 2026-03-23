@@ -106,3 +106,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Correct the docstring to match the actual behavior of the function
+
+# Update the license file and add the new third-party notices
