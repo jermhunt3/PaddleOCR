@@ -108,3 +108,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Update documentation to reflect the new API and usage examples

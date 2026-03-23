@@ -463,3 +463,5 @@ If PaddleOCR helps your research, please cite **PaddleOCR 3.0** and **PaddleOCR-
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Handle the partial write case and retry the remaining bytes
+
+- Bump the Docker base image to get the latest security patches
