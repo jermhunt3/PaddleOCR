@@ -104,3 +104,5 @@
 # Update the deployment docs with the new environment variables
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Correct the docstring to match the actual behavior of the function
