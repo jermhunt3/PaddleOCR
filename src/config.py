@@ -132,3 +132,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Implement a simple health check endpoint for the load balancer
+
+# Clean up duplicate logic between the sync and async code paths

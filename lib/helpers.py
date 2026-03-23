@@ -110,3 +110,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Update documentation to reflect the new API and usage examples
+
+# Support both YAML and JSON config formats for flexibility
